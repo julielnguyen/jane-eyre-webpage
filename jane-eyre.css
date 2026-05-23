@@ -1,0 +1,732 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+#page-wrapper{
+    width: 100%;
+    text-align: center;
+    margin: auto;
+    color: antiquewhite;
+    background-color: black;
+}
+#container{
+    isolation: isolate;
+    background-color: black;
+}
+#topbar{
+    /*--I got the "position:sticky" code from my group member Rory--*/
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 3% 2% 1.5% 2%;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+#header{
+    font-family: "Times New Roman", Times, serif;
+    font-size: calc(20px + 1vw);
+}
+header p{
+    font-family: "Times New Roman", Times, serif;
+    font-size: calc(2px + 1vw);
+}
+nav{
+    width: 60%;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+nav li{
+    padding: 0 2%
+}
+nav a{
+    text-decoration: none;
+    font-size:calc(1px + 2vw);
+    color: antiquewhite;
+}
+#underline{
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+    text-underline-offset: 15px;
+    color: darkred;
+}
+#title{
+    background-image: url(src/field.jpeg);
+    padding: 20%;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    opacity: 1;
+    margin-bottom: 8%;
+    box-shadow: inset 0 0 500px 50px black;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    color: darkred;
+}
+#title h1{
+    font-size: calc(100px + 1vw);
+}
+#title p{
+    font-size: calc(20px + 1vw);
+    padding-top: 2%;
+}
+#book-cover{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-top: 4%;
+    margin-bottom: 4%;
+    width: 100vw;
+}
+#book-cover img{
+    margin: 5% 10%;
+    box-shadow: 0 0 100px 20px dimgrey;
+    border-radius: 50%;
+    max-width: 30%;
+}
+#quote{
+    width: 10%;
+    font-size: calc(20px + 1vw);
+    text-align: center;
+}
+#author{
+    display: flex;
+    flex-direction: row;
+    background-image: url(src/wallpaper.jpg);
+    box-shadow: inset 1px 20px 200px 150px black;
+}
+#author img{
+    max-width: 50vw;
+    margin: 20% 5% 10% 20%;
+}
+#author-text{
+    width: 50%;
+    margin: 10% 15%;
+    display: flex;
+    flex-direction: column;
+}
+#author-text h2{
+    font-size: calc(30px + 1vw);
+}
+#author-text p{
+    font-size: calc(5px + 1vw);
+    margin-top: 5%;
+}
+#syn{
+    background-image: url(src/stucco-wall.jpg);
+    background-repeat: no-repeat;
+    margin-top: 5%;
+    box-shadow: inset 1px 20px 300px 150px white;
+}
+#syn h2{
+    font-size: calc(50px + 1vw);
+    padding-top: 4%;
+    color: darkred;
+}
+#synopsis{
+    display: flex;
+    flex-direction: row;
+}
+#synopsis img{
+    max-width: 50vw;
+    margin: 3% 5% 7% 6%;
+}
+#synopsis-text{
+    width: 30%;
+    margin-left: 8%;
+    margin-top: 5%;
+    color: darkred;
+    font-size: calc(5px + 1vw);
+}
+#characters h2{
+    font-size: calc(50px + 1vw);
+    padding-bottom: 1%;
+}
+#caption{
+    font-size: calc(10px + 1vw);
+}
+#characters{
+    position: relative;
+    width: 80vw;
+    height: 60vw;
+    margin: 5% auto 7% auto;
+}
+#eyre, #rochester, #rivers, #reeds, #burns, #temple, #mason, #varens{
+    width: 30%;
+    height: 40%;
+    background-color: white;
+    position: absolute;
+    border-radius: 50%;
+    text-align: center;
+    margin-top: 5%;
+    z-index: 0;
+    font-size: calc(2px + 1vw);
+}
+#eyre{
+    right: 82%;
+    border: 3px solid antiquewhite;
+    background-image: url(src/eyre.jpg);
+    background-size: cover;
+    box-shadow: inset 0 0 250px 50px black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+}
+#eyre1{
+    font-size: calc(15px + 1vw);
+    z-index: 1;
+    position: absolute;
+    top: 44%;
+    left: 28%;
+    visibility: visible;
+}
+#eyre2{
+    z-index: 1;
+    position: absolute;
+    padding-right: 5%;
+    padding-left: 5%;
+    top: 30%;
+    left: 3%;
+    visibility: hidden;
+}
+#eyre:hover h3{
+    z-index: 1;
+    visibility: hidden;
+}
+#eyre:hover p{
+    z-index: 1;
+    visibility: visible;
+}
+#rochester{
+    left: 19.4%;
+    border: 3px solid antiquewhite;
+    background-image: url(src/rochester.jpg);
+    background-size: cover;
+    box-shadow: inset 0 0 200px 50px black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+}
+#rochester1{
+    font-size: calc(15px + 1vw);
+    z-index: 1;
+    position: absolute;
+    top: 44%;
+    left: 10%;
+    visibility: visible;
+}
+#rochester2{
+    z-index: 1;
+    position: absolute;
+    padding-right: 5%;
+    padding-left: 5%;
+    top: 40%;
+    left: 1%;
+    visibility: hidden;
+}
+#rochester:hover h3{
+    z-index: 1;
+    visibility: hidden;
+}
+#rochester:hover p{
+    z-index: 1;
+    visibility: visible;
+}
+#rivers{
+    left: 50.5%;
+    border: 3px solid antiquewhite;
+    background-image: url(src/rivers.jpg);
+    background-size: cover;
+    box-shadow: inset 0 0 200px 50px black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+}
+#rivers1{
+    font-size: calc(15px + 1vw);
+    z-index: 1;
+    position: absolute;
+    top: 44%;
+    left: 18%;
+    visibility: visible;
+}
+#rivers2{
+    z-index: 1;
+    position: absolute;
+    padding-right: 5%;
+    padding-left: 5%;
+    top: 40%;
+    left: 1%;
+    visibility: hidden;
+}
+#rivers:hover h3{
+    z-index: 1;
+    visibility: hidden;
+}
+#rivers:hover p{
+    z-index: 1;
+    visibility: visible;
+}
+#reeds{
+    left: 82%;
+    border: 3px solid antiquewhite;
+    background-image: url(src/reeds.jpg);
+    background-size: cover;
+    box-shadow: inset 0 0 200px 50px black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+}
+#reeds1{
+    font-size: calc(15px + 1vw);
+    z-index: 1;
+    position: absolute;
+    top: 44%;
+    left: 27%;
+    visibility: visible;
+}
+#reeds2{
+    z-index: 1;
+    position: absolute;
+    padding-right: 5%;
+    padding-left: 5%;
+    top: 40%;
+    left: 2%;
+    visibility: hidden;
+}
+#reeds:hover h3{
+    z-index: 1;
+    visibility: hidden;
+}
+#reeds:hover p{
+    z-index: 1;
+    visibility: visible;
+}
+#burns{
+    top: 56%;
+    right: 82%;
+    border: 3px solid antiquewhite;
+    background-image: url(src/burns.jpg);
+    background-size: cover;
+    box-shadow: inset 0 0 200px 50px black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+}
+#burns1{
+    font-size: calc(15px + 1vw);
+    z-index: 1;
+    position: absolute;
+    top: 44%;
+    left: 23%;
+    visibility: visible;
+}
+#burns2{
+    z-index: 1;
+    position: absolute;
+    padding-right: 5%;
+    padding-left: 5%;
+    top: 40%;
+    left: 2%;
+    visibility: hidden;
+}
+#burns:hover h3{
+    z-index: 1;
+    visibility: hidden;
+}
+#burns:hover p{
+    z-index: 1;
+    visibility: visible;
+}
+#temple{
+    top: 56%;
+    left: 19.4%;
+    border: 3px solid antiquewhite;
+    background-image: url(src/temple.jpeg);
+    background-size: cover;
+    box-shadow: inset 0 0 250px 50px black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+}
+#temple1{
+    font-size: calc(15px + 1vw);
+    z-index: 1;
+    position: absolute;
+    top: 44%;
+    left: 25%;
+    visibility: visible;
+}
+#temple2{
+    z-index: 1;
+    position: absolute;
+    padding-right: 5%;
+    padding-left: 5%;
+    top: 40%;
+    left: 2%;
+    visibility: hidden;
+}
+#temple:hover h3{
+    z-index: 1;
+    visibility: hidden;
+}
+#temple:hover p{
+    z-index: 1;
+    visibility: visible;
+}
+#mason{
+    top: 56%;
+    left: 50.6%;
+    border: 3px solid antiquewhite;
+    background-image: url(src/mason.jpeg);
+    background-size: cover;
+    box-shadow: inset 0 0 250px 50px black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+}
+#mason1{
+    font-size: calc(15px + 1vw);
+    z-index: 1;
+    position: absolute;
+    top: 44%;
+    left: 19%;
+    visibility: visible;
+}
+#mason2{
+    z-index: 1;
+    position: absolute;
+    padding-right: 5%;
+    padding-left: 5%;
+    top: 40%;
+    left: 2%;
+    visibility: hidden;
+}
+#mason:hover h3{
+    z-index: 1;
+    visibility: hidden;
+}
+#mason:hover p{
+    z-index: 1;
+    visibility: visible;
+}
+#varens{
+    top: 56%;
+    left: 82%;
+    border: 3px solid antiquewhite;
+    background-image: url(src/varens.jpeg);
+    background-size: cover;
+    box-shadow: inset 0 0 200px 50px black;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+}
+#varens1{
+    font-size: calc(15px + 1vw);
+    z-index: 1;
+    position: absolute;
+    top: 44%;
+    left: 21%;
+    visibility: visible;
+}
+#varens2{
+    z-index: 1;
+    position: absolute;
+    padding-right: 5%;
+    padding-left: 5%;
+    top: 40%;
+    left: 2%;
+    visibility: hidden;
+}
+#varens:hover h3{
+    z-index: 1;
+    visibility: hidden;
+}
+#varens:hover p{
+    z-index: 1;
+    visibility: visible;
+}
+#themes{
+    background-image: url("src/gothic-backdrop.png");
+    background-repeat: no-repeat;
+    padding: 8% 0 10% 0;
+    color: black;
+}
+#themes-text h2{
+    font-size: calc(50px + 1vw);
+    padding-bottom: 2%;
+}
+#themes-text p{
+    padding-top: 2%;
+    font-size: calc(5px + 1vw);
+}
+#themes-text{
+    width: 60%;
+    margin-left: 20%;
+    padding: 3% 5% 4% 5%;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+#quote2{
+    font-size: calc(20px + 1vw);
+    text-align: center;
+    padding-top: 2%;
+    padding-bottom: 5%;
+}
+#review h2{
+    font-size: calc(50px + 1vw);
+    color: darkred;
+    background-image: url(src/wood.jpg);
+    background-size: cover;
+}
+#library{
+    background-image: url("src/library.jpg");
+    height: 55vw;
+    box-shadow: inset 0 0 500px 50px black;
+}
+#review-content{
+    background-image: url(src/notebook.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 60vw;
+    height: 45vw;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    color: darkred;
+    left: 21%;
+    top: 10%;
+}
+#review1{
+    position: absolute;
+    left: 9%;
+    top: 12%;
+    padding: 0 57% 0 0;
+    font-size: calc(5px + 1vw);
+}
+#review2{
+    position: absolute;
+    right: 11%;
+    top: 12%;
+    padding: 0 0 0 55%;
+    font-size: calc(5px + 1vw);
+}
+#review3{
+    position: absolute;
+    left: 54%;
+    top: 80%;
+    font-size: calc(25px + 1vw);
+}
+#movie-adaptation h2{
+    font-size: calc(40px + 1vw);
+    margin: 5% auto;
+}
+#movie-scenes{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    height: 50vw;
+    width: 100vw;
+}
+#movie-scenes img{
+    max-width: 100%;
+}
+#movie1{
+    position: absolute;
+    width: 30%;
+    left: 3%;
+}
+#movie2{
+    position: absolute;
+    width: 30%;
+    left: 35%;
+}
+#movie3{
+    position: absolute;
+    width: 30%;
+    left: 67%;
+}
+#text{
+    font-size: calc(20px + 1vw);
+    border: 2px solid antiquewhite;
+    width: 100%;
+    margin: auto;
+    padding: 0.5% 0;
+    box-shadow: 0 0 100px 50px dimgrey;
+}
+#trailer{
+    background-image: url(src/movie-screen.jpg);
+    background-repeat: no-repeat;
+    height: 60vw;
+    position: relative;
+    box-shadow: inset 100px 0 100px 150px black;
+    width: 100vw;
+}
+iframe{
+    position: absolute;
+    left: 35%;
+    top: 15.5%;
+    width: 39%;
+    border: 5px solid darkred;
+}
+#video-text{
+    position: absolute;
+    color: darkred;
+    width: 7%;
+    left: 76.7%;
+    top: 17%;
+    font-size: calc(5px + 1vw);
+}
+footer{
+    padding: 2%;
+}
+footer p{
+    font-size: calc(5px + 1vw);
+}
+footer a{
+    color: darkred;
+}
+@font-face{
+    font-family: myFont1;
+    src: url(src/ManufacturingConsent-Regular.ttf)
+}
+@font-face{
+    font-family: myFont2;
+    src: url(src/Bellefair-Regular.ttf)
+}
+h1, h2{
+    font-family: myFont1, "lucida handwriting", cursive;
+}
+p, li{
+    font-family: myFont2, "lucida handwriting", cursive;
+}
+@media screen and (max-width: 900px){
+    #book-cover{
+        padding-top: 5%;
+    }
+    #quote{
+        font-size: calc(10px + 1vw);
+    }
+    #author{
+        height: 100vw;
+        padding-top: 10%;
+    }
+    /*--I used a code from https://stackoverflow.com/questions/32024278/how-to-make-vertically-scrollable-text-area
+     for vertically scrollable text areas--*/
+    #author-text p{
+        max-height: 50%;
+        overflow: hidden;
+        overflow-y: auto;
+    }
+    #synopsis-text p{
+        max-height: 80%;
+        overflow: hidden;
+        overflow-y: auto;
+    }
+    #characters{
+        height: 70vw;
+    }
+    #eyre, #rochester, #rivers, #reeds, #burns, #temple, #mason, #varens {
+        width: 30%;
+        height: 35%;
+    }
+    #eyre1{
+        top: 30%;
+        right: 25%;
+    }
+    #eyre2{
+        top: 25%;
+        overflow: hidden;
+        overflow-y: auto;
+    }
+    #rochester1{
+        top: 27%;
+        right: 25%;
+    }
+    #rochester2{
+        top: 33%;
+    }
+    #rivers1{
+        top: 15%;
+        right: 20%;
+    }
+    #rivers2{
+        top: 40%;
+    }
+    #reeds1{
+        top: 30%;
+        right: 20%;
+    }
+    #reeds2{
+        top: 35%;
+    }
+    #burns{
+        top: 63%;
+    }
+    #burns1{
+        top: 30%;
+        right: 20%;
+    }
+    #burns2{
+        top: 37%;
+    }
+    #temple{
+        top: 63%;
+    }
+    #temple1{
+        top: 27%;
+        right: 35%;
+    }
+    #temple2{
+        top: 38%;
+    }
+    #mason{
+        top: 63%;
+    }
+    #mason1{
+        top: 30%;
+        right: 20%;
+    }
+    #mason2{
+        top: 35%;
+    }
+    #varens{
+        top: 63%;
+    }
+    #varens1{
+        top: 30%;
+        right: 20%;
+    }
+    #varens2{
+        top: 35%;
+    }
+    #quote2{
+        font-size: calc(10px + 1vw);
+    }
+    #review1{
+        max-height: 80%;
+        overflow: hidden;
+        overflow-y: auto;
+    }
+    #review2{
+        max-height: 65%;
+        overflow: hidden;
+        overflow-y: auto;
+    }
+    #review3{
+        font-size: calc(8px + 1vw);
+        margin-top: 2%;
+    }
+    #movie-scenes{
+        height: 60vw;
+    }
+    #trailer{
+        height: 80vw;
+    }
+}
